@@ -1,3 +1,18 @@
-My second independent project,in which I use everything I have learnt (and maybe somethings I have not learnt yet).
+# 鉴证组
+这是一个关于青春、理想与热爱的故事。
+故事的开头总是不起眼的甚至是荒诞的，可它最终会在生活的土地上生根发芽，开出绚烂的花朵。
+主人公便是我们，一群出身平凡、普通而不平庸的高中生。
+我们兴趣不同、性格迥异，可命运将我们聚到一起，书写属于我们的故事。
+这里起于鉴证，却又不止鉴证。
+这里有精神的共鸣，更有思想的交锋。
+这是迷途之子面对生活发出的不屈的呐喊。
+或许对有的人来说，这不过是小孩子般的闹剧，可对于我们，这是青春的全部。
+最是人间留不住，朱颜辞镜花辞树。
+我们不得不将理想葬在昨天。
+幸而我们的希望就在明天。
+天行健，君子以自强不息。
+尽管朋友不在身边，我们依旧保持着————对生活的热爱。
+此生得与诸君相会，幸甚。
 
-I used search engines many times because I'm still not really familiar with all the different CSS properties.
+![alt text](images/微信图片_20261106220855_35_2.jpg)
+
